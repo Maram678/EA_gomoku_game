@@ -162,3 +162,7 @@ The board helpers in the original script (`create_board`, `drop_piece`, `is_vali
 ## Source
 
 Rewritten from a university course project that was first uploaded in May 2024 as a single script, `code.py`. The course presentation, `presentation.pptm`, is kept unchanged from that upload.
+
+## Licence
+
+Released under the [MIT License](LICENSE).
