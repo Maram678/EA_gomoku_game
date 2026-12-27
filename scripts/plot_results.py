@@ -1,6 +1,24 @@
-"""Draw the README figures and write summary.json from the files under results/.
+r"""Draw the README figures and write summary.json from the files under results/.
 
-    python scripts/plot_results.py --tags baseline [more tags] --game-tag baseline --game-seed 42
+The README figures were drawn with these two commands (the second one redraws
+evaluation.png and the game unchanged and adds the second curve figure):
+
+    python scripts/plot_results.py \
+        --bars "baseline=evolved, 30 gen.
+    (documented)" "gen1_selection_only=best of gen. 1
+    (selection only)" "improved_elite2_g100=elite 2,
+    100 gen." "improved_elite2_g100_mut=elite 2, 100 gen.,
+    stronger mutation" \
+        --curves baseline --curves-file training_curves.png \
+        --game-tag improved_elite2_g100_mut --game-seed 42
+
+    python scripts/plot_results.py --bars <same as above> \
+        --curves "improved_elite2_g100=elite 2" \
+                 "improved_elite2_g100_mut=elite 2, stronger mutation" \
+        --curves-file training_curves_improved.png \
+        --game-tag improved_elite2_g100_mut --game-seed 42
+
+The line breaks inside the --bars labels are part of the labels.
 
 Needs matplotlib and Pillow (not dependencies of the package).
 """
@@ -69,7 +87,7 @@ def curves(runs: list[dict], key: str) -> tuple[np.ndarray, np.ndarray]:
 
 
 def plot_training(tag_runs: dict[str, list[dict]], path: Path) -> None:
-    fig, axes = plt.subplots(1, 2, figsize=(10, 3.8), sharey=False)
+    fig, axes = plt.subplots(1, 2, figsize=(10, 3.8 + 0.25 * len(tag_runs)), sharey=False)
     colours = {"as_black": "#333333", "as_white": "#1f77b4"}
     styles = ["-", "--", ":"]
     for t, (tag, runs) in enumerate(tag_runs.items()):
@@ -99,12 +117,12 @@ def plot_training(tag_runs: dict[str, list[dict]], path: Path) -> None:
     axes[0].set_xlabel("generation")
     axes[0].set_ylabel("win rate")
     axes[0].set_ylim(0, 1)
-    axes[0].legend(fontsize=8, loc="lower right")
+    axes[0].legend(fontsize=8, loc="upper center", bbox_to_anchor=(0.5, -0.17), ncol=2)
     axes[1].set_title(f"Wins in the co-evolution games\n(mean ± sd over {n} seeds)",
                       fontsize=10)
     axes[1].set_xlabel("generation")
     axes[1].set_ylabel("wins per network")
-    axes[1].legend(fontsize=8, ncol=2)
+    axes[1].legend(fontsize=8, loc="upper center", bbox_to_anchor=(0.5, -0.17), ncol=2)
     for ax in axes:
         ax.grid(alpha=0.3)
     fig.tight_layout()
@@ -181,7 +199,8 @@ def render_game(game: dict, gif: Path, png: Path, label: str) -> None:
     durations = [180] * (len(frames) - 1) + [3000]
     frames[0].save(gif, save_all=True, append_images=frames[1:], duration=durations, loop=0,
                    optimize=True)
-    draw_board(moves, len(moves), f"{label}\nfinal position after {len(moves)} moves: {outcome}").save(png)
+    final = f"{label}\nfinal position after {len(moves)} moves: {outcome}"
+    draw_board(moves, len(moves), final).save(png)
 
 
 def main() -> None:
