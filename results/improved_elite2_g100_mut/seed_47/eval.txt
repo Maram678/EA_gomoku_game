@@ -1,0 +1,5 @@
+Opponent in every game: random mover
+player                 as black W/D/L   as white W/D/L  win rate
+evolved networks               95/0/5          82/0/18     0.885
+untrained networks            49/0/51          40/0/60     0.445
+random mover                  50/0/50          50/0/50     0.500

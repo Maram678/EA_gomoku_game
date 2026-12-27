@@ -1,0 +1,2215 @@
+{
+ "seed": 45,
+ "generations": 100,
+ "settings": {
+  "population_size": 20,
+  "hidden_size": 100,
+  "opponents": null,
+  "mutation_rate": 0.01,
+  "mutation_scale": 0.1,
+  "share_radius": 1.0,
+  "elite": 2
+ },
+ "history": [
+  {
+   "generation": 1,
+   "games": 400,
+   "black_wins": 181,
+   "white_wins": 219,
+   "draws": 0,
+   "mean_moves": 108.7225,
+   "best_black_wins": 13,
+   "mean_black_wins": 9.05,
+   "best_white_wins": 17,
+   "mean_white_wins": 10.95,
+   "probe_black": {
+    "wins": 32,
+    "draws": 0,
+    "losses": 18
+   },
+   "probe_white": {
+    "wins": 39,
+    "draws": 0,
+    "losses": 11
+   }
+  },
+  {
+   "generation": 2,
+   "games": 400,
+   "black_wins": 198,
+   "white_wins": 202,
+   "draws": 0,
+   "mean_moves": 107.145,
+   "best_black_wins": 17,
+   "mean_black_wins": 9.9,
+   "best_white_wins": 15,
+   "mean_white_wins": 10.1,
+   "probe_black": {
+    "wins": 31,
+    "draws": 0,
+    "losses": 19
+   },
+   "probe_white": {
+    "wins": 29,
+    "draws": 0,
+    "losses": 21
+   }
+  },
+  {
+   "generation": 3,
+   "games": 400,
+   "black_wins": 187,
+   "white_wins": 213,
+   "draws": 0,
+   "mean_moves": 103.7875,
+   "best_black_wins": 13,
+   "mean_black_wins": 9.35,
+   "best_white_wins": 15,
+   "mean_white_wins": 10.65,
+   "probe_black": {
+    "wins": 21,
+    "draws": 0,
+    "losses": 29
+   },
+   "probe_white": {
+    "wins": 35,
+    "draws": 0,
+    "losses": 15
+   }
+  },
+  {
+   "generation": 4,
+   "games": 400,
+   "black_wins": 195,
+   "white_wins": 205,
+   "draws": 0,
+   "mean_moves": 103.6375,
+   "best_black_wins": 16,
+   "mean_black_wins": 9.75,
+   "best_white_wins": 15,
+   "mean_white_wins": 10.25,
+   "probe_black": {
+    "wins": 28,
+    "draws": 0,
+    "losses": 22
+   },
+   "probe_white": {
+    "wins": 32,
+    "draws": 0,
+    "losses": 18
+   }
+  },
+  {
+   "generation": 5,
+   "games": 400,
+   "black_wins": 200,
+   "white_wins": 200,
+   "draws": 0,
+   "mean_moves": 101.485,
+   "best_black_wins": 15,
+   "mean_black_wins": 10.0,
+   "best_white_wins": 16,
+   "mean_white_wins": 10.0,
+   "probe_black": {
+    "wins": 32,
+    "draws": 0,
+    "losses": 18
+   },
+   "probe_white": {
+    "wins": 33,
+    "draws": 0,
+    "losses": 17
+   }
+  },
+  {
+   "generation": 6,
+   "games": 400,
+   "black_wins": 196,
+   "white_wins": 204,
+   "draws": 0,
+   "mean_moves": 102.825,
+   "best_black_wins": 14,
+   "mean_black_wins": 9.8,
+   "best_white_wins": 16,
+   "mean_white_wins": 10.2,
+   "probe_black": {
+    "wins": 34,
+    "draws": 0,
+    "losses": 16
+   },
+   "probe_white": {
+    "wins": 30,
+    "draws": 0,
+    "losses": 20
+   }
+  },
+  {
+   "generation": 7,
+   "games": 400,
+   "black_wins": 202,
+   "white_wins": 198,
+   "draws": 0,
+   "mean_moves": 104.945,
+   "best_black_wins": 13,
+   "mean_black_wins": 10.1,
+   "best_white_wins": 15,
+   "mean_white_wins": 9.9,
+   "probe_black": {
+    "wins": 35,
+    "draws": 0,
+    "losses": 15
+   },
+   "probe_white": {
+    "wins": 39,
+    "draws": 0,
+    "losses": 11
+   }
+  },
+  {
+   "generation": 8,
+   "games": 400,
+   "black_wins": 191,
+   "white_wins": 209,
+   "draws": 0,
+   "mean_moves": 103.2025,
+   "best_black_wins": 15,
+   "mean_black_wins": 9.55,
+   "best_white_wins": 17,
+   "mean_white_wins": 10.45,
+   "probe_black": {
+    "wins": 36,
+    "draws": 0,
+    "losses": 14
+   },
+   "probe_white": {
+    "wins": 33,
+    "draws": 0,
+    "losses": 17
+   }
+  },
+  {
+   "generation": 9,
+   "games": 400,
+   "black_wins": 203,
+   "white_wins": 197,
+   "draws": 0,
+   "mean_moves": 100.5225,
+   "best_black_wins": 15,
+   "mean_black_wins": 10.15,
+   "best_white_wins": 15,
+   "mean_white_wins": 9.85,
+   "probe_black": {
+    "wins": 34,
+    "draws": 0,
+    "losses": 16
+   },
+   "probe_white": {
+    "wins": 35,
+    "draws": 0,
+    "losses": 15
+   }
+  },
+  {
+   "generation": 10,
+   "games": 400,
+   "black_wins": 196,
+   "white_wins": 204,
+   "draws": 0,
+   "mean_moves": 95.75,
+   "best_black_wins": 15,
+   "mean_black_wins": 9.8,
+   "best_white_wins": 16,
+   "mean_white_wins": 10.2,
+   "probe_black": {
+    "wins": 42,
+    "draws": 0,
+    "losses": 8
+   },
+   "probe_white": {
+    "wins": 34,
+    "draws": 0,
+    "losses": 16
+   }
+  },
+  {
+   "generation": 11,
+   "games": 400,
+   "black_wins": 203,
+   "white_wins": 197,
+   "draws": 0,
+   "mean_moves": 92.5625,
+   "best_black_wins": 15,
+   "mean_black_wins": 10.15,
+   "best_white_wins": 15,
+   "mean_white_wins": 9.85,
+   "probe_black": {
+    "wins": 43,
+    "draws": 0,
+    "losses": 7
+   },
+   "probe_white": {
+    "wins": 29,
+    "draws": 0,
+    "losses": 21
+   }
+  },
+  {
+   "generation": 12,
+   "games": 400,
+   "black_wins": 194,
+   "white_wins": 206,
+   "draws": 0,
+   "mean_moves": 92.625,
+   "best_black_wins": 16,
+   "mean_black_wins": 9.7,
+   "best_white_wins": 15,
+   "mean_white_wins": 10.3,
+   "probe_black": {
+    "wins": 37,
+    "draws": 0,
+    "losses": 13
+   },
+   "probe_white": {
+    "wins": 41,
+    "draws": 0,
+    "losses": 9
+   }
+  },
+  {
+   "generation": 13,
+   "games": 400,
+   "black_wins": 201,
+   "white_wins": 199,
+   "draws": 0,
+   "mean_moves": 97.1625,
+   "best_black_wins": 16,
+   "mean_black_wins": 10.05,
+   "best_white_wins": 15,
+   "mean_white_wins": 9.95,
+   "probe_black": {
+    "wins": 34,
+    "draws": 0,
+    "losses": 16
+   },
+   "probe_white": {
+    "wins": 34,
+    "draws": 0,
+    "losses": 16
+   }
+  },
+  {
+   "generation": 14,
+   "games": 400,
+   "black_wins": 198,
+   "white_wins": 202,
+   "draws": 0,
+   "mean_moves": 98.33,
+   "best_black_wins": 14,
+   "mean_black_wins": 9.9,
+   "best_white_wins": 16,
+   "mean_white_wins": 10.1,
+   "probe_black": {
+    "wins": 41,
+    "draws": 0,
+    "losses": 9
+   },
+   "probe_white": {
+    "wins": 36,
+    "draws": 0,
+    "losses": 14
+   }
+  },
+  {
+   "generation": 15,
+   "games": 400,
+   "black_wins": 215,
+   "white_wins": 185,
+   "draws": 0,
+   "mean_moves": 92.9925,
+   "best_black_wins": 19,
+   "mean_black_wins": 10.75,
+   "best_white_wins": 16,
+   "mean_white_wins": 9.25,
+   "probe_black": {
+    "wins": 45,
+    "draws": 0,
+    "losses": 5
+   },
+   "probe_white": {
+    "wins": 37,
+    "draws": 0,
+    "losses": 13
+   }
+  },
+  {
+   "generation": 16,
+   "games": 400,
+   "black_wins": 229,
+   "white_wins": 171,
+   "draws": 0,
+   "mean_moves": 93.3925,
+   "best_black_wins": 18,
+   "mean_black_wins": 11.45,
+   "best_white_wins": 14,
+   "mean_white_wins": 8.55,
+   "probe_black": {
+    "wins": 44,
+    "draws": 0,
+    "losses": 6
+   },
+   "probe_white": {
+    "wins": 37,
+    "draws": 0,
+    "losses": 13
+   }
+  },
+  {
+   "generation": 17,
+   "games": 400,
+   "black_wins": 220,
+   "white_wins": 180,
+   "draws": 0,
+   "mean_moves": 91.93,
+   "best_black_wins": 16,
+   "mean_black_wins": 11.0,
+   "best_white_wins": 16,
+   "mean_white_wins": 9.0,
+   "probe_black": {
+    "wins": 40,
+    "draws": 0,
+    "losses": 10
+   },
+   "probe_white": {
+    "wins": 37,
+    "draws": 0,
+    "losses": 13
+   }
+  },
+  {
+   "generation": 18,
+   "games": 400,
+   "black_wins": 232,
+   "white_wins": 168,
+   "draws": 0,
+   "mean_moves": 86.725,
+   "best_black_wins": 17,
+   "mean_black_wins": 11.6,
+   "best_white_wins": 13,
+   "mean_white_wins": 8.4,
+   "probe_black": {
+    "wins": 38,
+    "draws": 0,
+    "losses": 12
+   },
+   "probe_white": {
+    "wins": 33,
+    "draws": 0,
+    "losses": 17
+   }
+  },
+  {
+   "generation": 19,
+   "games": 400,
+   "black_wins": 246,
+   "white_wins": 154,
+   "draws": 0,
+   "mean_moves": 88.49,
+   "best_black_wins": 18,
+   "mean_black_wins": 12.3,
+   "best_white_wins": 15,
+   "mean_white_wins": 7.7,
+   "probe_black": {
+    "wins": 38,
+    "draws": 0,
+    "losses": 12
+   },
+   "probe_white": {
+    "wins": 40,
+    "draws": 0,
+    "losses": 10
+   }
+  },
+  {
+   "generation": 20,
+   "games": 400,
+   "black_wins": 215,
+   "white_wins": 185,
+   "draws": 0,
+   "mean_moves": 90.9925,
+   "best_black_wins": 16,
+   "mean_black_wins": 10.75,
+   "best_white_wins": 13,
+   "mean_white_wins": 9.25,
+   "probe_black": {
+    "wins": 38,
+    "draws": 0,
+    "losses": 12
+   },
+   "probe_white": {
+    "wins": 21,
+    "draws": 0,
+    "losses": 29
+   }
+  },
+  {
+   "generation": 21,
+   "games": 400,
+   "black_wins": 218,
+   "white_wins": 182,
+   "draws": 0,
+   "mean_moves": 92.885,
+   "best_black_wins": 16,
+   "mean_black_wins": 10.9,
+   "best_white_wins": 15,
+   "mean_white_wins": 9.1,
+   "probe_black": {
+    "wins": 42,
+    "draws": 0,
+    "losses": 8
+   },
+   "probe_white": {
+    "wins": 39,
+    "draws": 0,
+    "losses": 11
+   }
+  },
+  {
+   "generation": 22,
+   "games": 400,
+   "black_wins": 206,
+   "white_wins": 194,
+   "draws": 0,
+   "mean_moves": 93.545,
+   "best_black_wins": 15,
+   "mean_black_wins": 10.3,
+   "best_white_wins": 15,
+   "mean_white_wins": 9.7,
+   "probe_black": {
+    "wins": 35,
+    "draws": 0,
+    "losses": 15
+   },
+   "probe_white": {
+    "wins": 44,
+    "draws": 0,
+    "losses": 6
+   }
+  },
+  {
+   "generation": 23,
+   "games": 400,
+   "black_wins": 217,
+   "white_wins": 183,
+   "draws": 0,
+   "mean_moves": 92.8475,
+   "best_black_wins": 16,
+   "mean_black_wins": 10.85,
+   "best_white_wins": 15,
+   "mean_white_wins": 9.15,
+   "probe_black": {
+    "wins": 35,
+    "draws": 0,
+    "losses": 15
+   },
+   "probe_white": {
+    "wins": 38,
+    "draws": 0,
+    "losses": 12
+   }
+  },
+  {
+   "generation": 24,
+   "games": 400,
+   "black_wins": 181,
+   "white_wins": 219,
+   "draws": 0,
+   "mean_moves": 87.4325,
+   "best_black_wins": 14,
+   "mean_black_wins": 9.05,
+   "best_white_wins": 17,
+   "mean_white_wins": 10.95,
+   "probe_black": {
+    "wins": 41,
+    "draws": 0,
+    "losses": 9
+   },
+   "probe_white": {
+    "wins": 46,
+    "draws": 0,
+    "losses": 4
+   }
+  },
+  {
+   "generation": 25,
+   "games": 400,
+   "black_wins": 227,
+   "white_wins": 173,
+   "draws": 0,
+   "mean_moves": 91.4225,
+   "best_black_wins": 15,
+   "mean_black_wins": 11.35,
+   "best_white_wins": 14,
+   "mean_white_wins": 8.65,
+   "probe_black": {
+    "wins": 38,
+    "draws": 0,
+    "losses": 12
+   },
+   "probe_white": {
+    "wins": 41,
+    "draws": 0,
+    "losses": 9
+   }
+  },
+  {
+   "generation": 26,
+   "games": 400,
+   "black_wins": 229,
+   "white_wins": 171,
+   "draws": 0,
+   "mean_moves": 97.0575,
+   "best_black_wins": 18,
+   "mean_black_wins": 11.45,
+   "best_white_wins": 14,
+   "mean_white_wins": 8.55,
+   "probe_black": {
+    "wins": 38,
+    "draws": 0,
+    "losses": 12
+   },
+   "probe_white": {
+    "wins": 32,
+    "draws": 0,
+    "losses": 18
+   }
+  },
+  {
+   "generation": 27,
+   "games": 400,
+   "black_wins": 200,
+   "white_wins": 200,
+   "draws": 0,
+   "mean_moves": 95.42,
+   "best_black_wins": 17,
+   "mean_black_wins": 10.0,
+   "best_white_wins": 16,
+   "mean_white_wins": 10.0,
+   "probe_black": {
+    "wins": 28,
+    "draws": 0,
+    "losses": 22
+   },
+   "probe_white": {
+    "wins": 45,
+    "draws": 0,
+    "losses": 5
+   }
+  },
+  {
+   "generation": 28,
+   "games": 400,
+   "black_wins": 225,
+   "white_wins": 175,
+   "draws": 0,
+   "mean_moves": 102.7925,
+   "best_black_wins": 15,
+   "mean_black_wins": 11.25,
+   "best_white_wins": 16,
+   "mean_white_wins": 8.75,
+   "probe_black": {
+    "wins": 40,
+    "draws": 0,
+    "losses": 10
+   },
+   "probe_white": {
+    "wins": 39,
+    "draws": 0,
+    "losses": 11
+   }
+  },
+  {
+   "generation": 29,
+   "games": 400,
+   "black_wins": 201,
+   "white_wins": 199,
+   "draws": 0,
+   "mean_moves": 98.2725,
+   "best_black_wins": 15,
+   "mean_black_wins": 10.05,
+   "best_white_wins": 14,
+   "mean_white_wins": 9.95,
+   "probe_black": {
+    "wins": 42,
+    "draws": 0,
+    "losses": 8
+   },
+   "probe_white": {
+    "wins": 42,
+    "draws": 0,
+    "losses": 8
+   }
+  },
+  {
+   "generation": 30,
+   "games": 400,
+   "black_wins": 229,
+   "white_wins": 171,
+   "draws": 0,
+   "mean_moves": 102.4475,
+   "best_black_wins": 16,
+   "mean_black_wins": 11.45,
+   "best_white_wins": 14,
+   "mean_white_wins": 8.55,
+   "probe_black": {
+    "wins": 32,
+    "draws": 0,
+    "losses": 18
+   },
+   "probe_white": {
+    "wins": 32,
+    "draws": 0,
+    "losses": 18
+   }
+  },
+  {
+   "generation": 31,
+   "games": 400,
+   "black_wins": 236,
+   "white_wins": 164,
+   "draws": 0,
+   "mean_moves": 97.56,
+   "best_black_wins": 18,
+   "mean_black_wins": 11.8,
+   "best_white_wins": 15,
+   "mean_white_wins": 8.2,
+   "probe_black": {
+    "wins": 38,
+    "draws": 0,
+    "losses": 12
+   },
+   "probe_white": {
+    "wins": 27,
+    "draws": 0,
+    "losses": 23
+   }
+  },
+  {
+   "generation": 32,
+   "games": 400,
+   "black_wins": 220,
+   "white_wins": 180,
+   "draws": 0,
+   "mean_moves": 97.415,
+   "best_black_wins": 16,
+   "mean_black_wins": 11.0,
+   "best_white_wins": 16,
+   "mean_white_wins": 9.0,
+   "probe_black": {
+    "wins": 39,
+    "draws": 0,
+    "losses": 11
+   },
+   "probe_white": {
+    "wins": 34,
+    "draws": 0,
+    "losses": 16
+   }
+  },
+  {
+   "generation": 33,
+   "games": 400,
+   "black_wins": 203,
+   "white_wins": 197,
+   "draws": 0,
+   "mean_moves": 95.4975,
+   "best_black_wins": 15,
+   "mean_black_wins": 10.15,
+   "best_white_wins": 15,
+   "mean_white_wins": 9.85,
+   "probe_black": {
+    "wins": 30,
+    "draws": 0,
+    "losses": 20
+   },
+   "probe_white": {
+    "wins": 31,
+    "draws": 0,
+    "losses": 19
+   }
+  },
+  {
+   "generation": 34,
+   "games": 400,
+   "black_wins": 219,
+   "white_wins": 181,
+   "draws": 0,
+   "mean_moves": 95.2325,
+   "best_black_wins": 17,
+   "mean_black_wins": 10.95,
+   "best_white_wins": 15,
+   "mean_white_wins": 9.05,
+   "probe_black": {
+    "wins": 30,
+    "draws": 0,
+    "losses": 20
+   },
+   "probe_white": {
+    "wins": 26,
+    "draws": 0,
+    "losses": 24
+   }
+  },
+  {
+   "generation": 35,
+   "games": 400,
+   "black_wins": 208,
+   "white_wins": 192,
+   "draws": 0,
+   "mean_moves": 95.66,
+   "best_black_wins": 16,
+   "mean_black_wins": 10.4,
+   "best_white_wins": 15,
+   "mean_white_wins": 9.6,
+   "probe_black": {
+    "wins": 34,
+    "draws": 0,
+    "losses": 16
+   },
+   "probe_white": {
+    "wins": 24,
+    "draws": 0,
+    "losses": 26
+   }
+  },
+  {
+   "generation": 36,
+   "games": 400,
+   "black_wins": 233,
+   "white_wins": 167,
+   "draws": 0,
+   "mean_moves": 95.4775,
+   "best_black_wins": 19,
+   "mean_black_wins": 11.65,
+   "best_white_wins": 13,
+   "mean_white_wins": 8.35,
+   "probe_black": {
+    "wins": 36,
+    "draws": 0,
+    "losses": 14
+   },
+   "probe_white": {
+    "wins": 35,
+    "draws": 0,
+    "losses": 15
+   }
+  },
+  {
+   "generation": 37,
+   "games": 400,
+   "black_wins": 269,
+   "white_wins": 131,
+   "draws": 0,
+   "mean_moves": 95.0975,
+   "best_black_wins": 18,
+   "mean_black_wins": 13.45,
+   "best_white_wins": 12,
+   "mean_white_wins": 6.55,
+   "probe_black": {
+    "wins": 42,
+    "draws": 0,
+    "losses": 8
+   },
+   "probe_white": {
+    "wins": 24,
+    "draws": 0,
+    "losses": 26
+   }
+  },
+  {
+   "generation": 38,
+   "games": 400,
+   "black_wins": 260,
+   "white_wins": 140,
+   "draws": 0,
+   "mean_moves": 93.94,
+   "best_black_wins": 18,
+   "mean_black_wins": 13.0,
+   "best_white_wins": 16,
+   "mean_white_wins": 7.0,
+   "probe_black": {
+    "wins": 34,
+    "draws": 0,
+    "losses": 16
+   },
+   "probe_white": {
+    "wins": 29,
+    "draws": 0,
+    "losses": 21
+   }
+  },
+  {
+   "generation": 39,
+   "games": 400,
+   "black_wins": 259,
+   "white_wins": 141,
+   "draws": 0,
+   "mean_moves": 91.0325,
+   "best_black_wins": 16,
+   "mean_black_wins": 12.95,
+   "best_white_wins": 12,
+   "mean_white_wins": 7.05,
+   "probe_black": {
+    "wins": 30,
+    "draws": 0,
+    "losses": 20
+   },
+   "probe_white": {
+    "wins": 25,
+    "draws": 0,
+    "losses": 25
+   }
+  },
+  {
+   "generation": 40,
+   "games": 400,
+   "black_wins": 249,
+   "white_wins": 151,
+   "draws": 0,
+   "mean_moves": 91.3575,
+   "best_black_wins": 17,
+   "mean_black_wins": 12.45,
+   "best_white_wins": 11,
+   "mean_white_wins": 7.55,
+   "probe_black": {
+    "wins": 39,
+    "draws": 0,
+    "losses": 11
+   },
+   "probe_white": {
+    "wins": 25,
+    "draws": 0,
+    "losses": 25
+   }
+  },
+  {
+   "generation": 41,
+   "games": 400,
+   "black_wins": 250,
+   "white_wins": 150,
+   "draws": 0,
+   "mean_moves": 87.92,
+   "best_black_wins": 18,
+   "mean_black_wins": 12.5,
+   "best_white_wins": 10,
+   "mean_white_wins": 7.5,
+   "probe_black": {
+    "wins": 35,
+    "draws": 0,
+    "losses": 15
+   },
+   "probe_white": {
+    "wins": 26,
+    "draws": 0,
+    "losses": 24
+   }
+  },
+  {
+   "generation": 42,
+   "games": 400,
+   "black_wins": 261,
+   "white_wins": 139,
+   "draws": 0,
+   "mean_moves": 90.2025,
+   "best_black_wins": 19,
+   "mean_black_wins": 13.05,
+   "best_white_wins": 12,
+   "mean_white_wins": 6.95,
+   "probe_black": {
+    "wins": 38,
+    "draws": 0,
+    "losses": 12
+   },
+   "probe_white": {
+    "wins": 24,
+    "draws": 0,
+    "losses": 26
+   }
+  },
+  {
+   "generation": 43,
+   "games": 400,
+   "black_wins": 251,
+   "white_wins": 149,
+   "draws": 0,
+   "mean_moves": 96.5225,
+   "best_black_wins": 18,
+   "mean_black_wins": 12.55,
+   "best_white_wins": 14,
+   "mean_white_wins": 7.45,
+   "probe_black": {
+    "wins": 37,
+    "draws": 0,
+    "losses": 13
+   },
+   "probe_white": {
+    "wins": 23,
+    "draws": 0,
+    "losses": 27
+   }
+  },
+  {
+   "generation": 44,
+   "games": 400,
+   "black_wins": 235,
+   "white_wins": 165,
+   "draws": 0,
+   "mean_moves": 92.5825,
+   "best_black_wins": 16,
+   "mean_black_wins": 11.75,
+   "best_white_wins": 11,
+   "mean_white_wins": 8.25,
+   "probe_black": {
+    "wins": 40,
+    "draws": 0,
+    "losses": 10
+   },
+   "probe_white": {
+    "wins": 22,
+    "draws": 0,
+    "losses": 28
+   }
+  },
+  {
+   "generation": 45,
+   "games": 400,
+   "black_wins": 230,
+   "white_wins": 170,
+   "draws": 0,
+   "mean_moves": 95.34,
+   "best_black_wins": 16,
+   "mean_black_wins": 11.5,
+   "best_white_wins": 14,
+   "mean_white_wins": 8.5,
+   "probe_black": {
+    "wins": 37,
+    "draws": 0,
+    "losses": 13
+   },
+   "probe_white": {
+    "wins": 27,
+    "draws": 0,
+    "losses": 23
+   }
+  },
+  {
+   "generation": 46,
+   "games": 400,
+   "black_wins": 243,
+   "white_wins": 157,
+   "draws": 0,
+   "mean_moves": 91.9425,
+   "best_black_wins": 18,
+   "mean_black_wins": 12.15,
+   "best_white_wins": 12,
+   "mean_white_wins": 7.85,
+   "probe_black": {
+    "wins": 42,
+    "draws": 0,
+    "losses": 8
+   },
+   "probe_white": {
+    "wins": 27,
+    "draws": 0,
+    "losses": 23
+   }
+  },
+  {
+   "generation": 47,
+   "games": 400,
+   "black_wins": 235,
+   "white_wins": 165,
+   "draws": 0,
+   "mean_moves": 95.6475,
+   "best_black_wins": 16,
+   "mean_black_wins": 11.75,
+   "best_white_wins": 13,
+   "mean_white_wins": 8.25,
+   "probe_black": {
+    "wins": 39,
+    "draws": 0,
+    "losses": 11
+   },
+   "probe_white": {
+    "wins": 26,
+    "draws": 0,
+    "losses": 24
+   }
+  },
+  {
+   "generation": 48,
+   "games": 400,
+   "black_wins": 237,
+   "white_wins": 163,
+   "draws": 0,
+   "mean_moves": 95.2675,
+   "best_black_wins": 17,
+   "mean_black_wins": 11.85,
+   "best_white_wins": 13,
+   "mean_white_wins": 8.15,
+   "probe_black": {
+    "wins": 42,
+    "draws": 0,
+    "losses": 8
+   },
+   "probe_white": {
+    "wins": 27,
+    "draws": 0,
+    "losses": 23
+   }
+  },
+  {
+   "generation": 49,
+   "games": 400,
+   "black_wins": 257,
+   "white_wins": 143,
+   "draws": 0,
+   "mean_moves": 89.3625,
+   "best_black_wins": 19,
+   "mean_black_wins": 12.85,
+   "best_white_wins": 12,
+   "mean_white_wins": 7.15,
+   "probe_black": {
+    "wins": 38,
+    "draws": 0,
+    "losses": 12
+   },
+   "probe_white": {
+    "wins": 32,
+    "draws": 0,
+    "losses": 18
+   }
+  },
+  {
+   "generation": 50,
+   "games": 400,
+   "black_wins": 255,
+   "white_wins": 145,
+   "draws": 0,
+   "mean_moves": 83.8325,
+   "best_black_wins": 20,
+   "mean_black_wins": 12.75,
+   "best_white_wins": 11,
+   "mean_white_wins": 7.25,
+   "probe_black": {
+    "wins": 45,
+    "draws": 0,
+    "losses": 5
+   },
+   "probe_white": {
+    "wins": 30,
+    "draws": 0,
+    "losses": 20
+   }
+  },
+  {
+   "generation": 51,
+   "games": 400,
+   "black_wins": 240,
+   "white_wins": 160,
+   "draws": 0,
+   "mean_moves": 88.165,
+   "best_black_wins": 20,
+   "mean_black_wins": 12.0,
+   "best_white_wins": 11,
+   "mean_white_wins": 8.0,
+   "probe_black": {
+    "wins": 41,
+    "draws": 0,
+    "losses": 9
+   },
+   "probe_white": {
+    "wins": 29,
+    "draws": 0,
+    "losses": 21
+   }
+  },
+  {
+   "generation": 52,
+   "games": 400,
+   "black_wins": 291,
+   "white_wins": 109,
+   "draws": 0,
+   "mean_moves": 75.3625,
+   "best_black_wins": 20,
+   "mean_black_wins": 14.55,
+   "best_white_wins": 10,
+   "mean_white_wins": 5.45,
+   "probe_black": {
+    "wins": 44,
+    "draws": 0,
+    "losses": 6
+   },
+   "probe_white": {
+    "wins": 24,
+    "draws": 0,
+    "losses": 26
+   }
+  },
+  {
+   "generation": 53,
+   "games": 400,
+   "black_wins": 263,
+   "white_wins": 137,
+   "draws": 0,
+   "mean_moves": 78.9125,
+   "best_black_wins": 20,
+   "mean_black_wins": 13.15,
+   "best_white_wins": 12,
+   "mean_white_wins": 6.85,
+   "probe_black": {
+    "wins": 39,
+    "draws": 0,
+    "losses": 11
+   },
+   "probe_white": {
+    "wins": 25,
+    "draws": 0,
+    "losses": 25
+   }
+  },
+  {
+   "generation": 54,
+   "games": 400,
+   "black_wins": 324,
+   "white_wins": 76,
+   "draws": 0,
+   "mean_moves": 74.24,
+   "best_black_wins": 20,
+   "mean_black_wins": 16.2,
+   "best_white_wins": 11,
+   "mean_white_wins": 3.8,
+   "probe_black": {
+    "wins": 45,
+    "draws": 0,
+    "losses": 5
+   },
+   "probe_white": {
+    "wins": 27,
+    "draws": 0,
+    "losses": 23
+   }
+  },
+  {
+   "generation": 55,
+   "games": 400,
+   "black_wins": 297,
+   "white_wins": 103,
+   "draws": 0,
+   "mean_moves": 79.6025,
+   "best_black_wins": 20,
+   "mean_black_wins": 14.85,
+   "best_white_wins": 10,
+   "mean_white_wins": 5.15,
+   "probe_black": {
+    "wins": 40,
+    "draws": 0,
+    "losses": 10
+   },
+   "probe_white": {
+    "wins": 27,
+    "draws": 0,
+    "losses": 23
+   }
+  },
+  {
+   "generation": 56,
+   "games": 400,
+   "black_wins": 322,
+   "white_wins": 78,
+   "draws": 0,
+   "mean_moves": 76.835,
+   "best_black_wins": 19,
+   "mean_black_wins": 16.1,
+   "best_white_wins": 9,
+   "mean_white_wins": 3.9,
+   "probe_black": {
+    "wins": 39,
+    "draws": 0,
+    "losses": 11
+   },
+   "probe_white": {
+    "wins": 22,
+    "draws": 0,
+    "losses": 28
+   }
+  },
+  {
+   "generation": 57,
+   "games": 400,
+   "black_wins": 293,
+   "white_wins": 107,
+   "draws": 0,
+   "mean_moves": 78.8025,
+   "best_black_wins": 20,
+   "mean_black_wins": 14.65,
+   "best_white_wins": 11,
+   "mean_white_wins": 5.35,
+   "probe_black": {
+    "wins": 43,
+    "draws": 0,
+    "losses": 7
+   },
+   "probe_white": {
+    "wins": 25,
+    "draws": 0,
+    "losses": 25
+   }
+  },
+  {
+   "generation": 58,
+   "games": 400,
+   "black_wins": 293,
+   "white_wins": 107,
+   "draws": 0,
+   "mean_moves": 85.6925,
+   "best_black_wins": 20,
+   "mean_black_wins": 14.65,
+   "best_white_wins": 11,
+   "mean_white_wins": 5.35,
+   "probe_black": {
+    "wins": 45,
+    "draws": 0,
+    "losses": 5
+   },
+   "probe_white": {
+    "wins": 35,
+    "draws": 0,
+    "losses": 15
+   }
+  },
+  {
+   "generation": 59,
+   "games": 400,
+   "black_wins": 297,
+   "white_wins": 103,
+   "draws": 0,
+   "mean_moves": 87.6875,
+   "best_black_wins": 18,
+   "mean_black_wins": 14.85,
+   "best_white_wins": 11,
+   "mean_white_wins": 5.15,
+   "probe_black": {
+    "wins": 47,
+    "draws": 0,
+    "losses": 3
+   },
+   "probe_white": {
+    "wins": 29,
+    "draws": 0,
+    "losses": 21
+   }
+  },
+  {
+   "generation": 60,
+   "games": 400,
+   "black_wins": 285,
+   "white_wins": 115,
+   "draws": 0,
+   "mean_moves": 85.6675,
+   "best_black_wins": 19,
+   "mean_black_wins": 14.25,
+   "best_white_wins": 13,
+   "mean_white_wins": 5.75,
+   "probe_black": {
+    "wins": 44,
+    "draws": 0,
+    "losses": 6
+   },
+   "probe_white": {
+    "wins": 25,
+    "draws": 0,
+    "losses": 25
+   }
+  },
+  {
+   "generation": 61,
+   "games": 400,
+   "black_wins": 260,
+   "white_wins": 140,
+   "draws": 0,
+   "mean_moves": 92.5,
+   "best_black_wins": 19,
+   "mean_black_wins": 13.0,
+   "best_white_wins": 12,
+   "mean_white_wins": 7.0,
+   "probe_black": {
+    "wins": 44,
+    "draws": 0,
+    "losses": 6
+   },
+   "probe_white": {
+    "wins": 23,
+    "draws": 0,
+    "losses": 27
+   }
+  },
+  {
+   "generation": 62,
+   "games": 400,
+   "black_wins": 255,
+   "white_wins": 145,
+   "draws": 0,
+   "mean_moves": 92.1525,
+   "best_black_wins": 18,
+   "mean_black_wins": 12.75,
+   "best_white_wins": 14,
+   "mean_white_wins": 7.25,
+   "probe_black": {
+    "wins": 42,
+    "draws": 0,
+    "losses": 8
+   },
+   "probe_white": {
+    "wins": 23,
+    "draws": 0,
+    "losses": 27
+   }
+  },
+  {
+   "generation": 63,
+   "games": 400,
+   "black_wins": 291,
+   "white_wins": 109,
+   "draws": 0,
+   "mean_moves": 90.1025,
+   "best_black_wins": 19,
+   "mean_black_wins": 14.55,
+   "best_white_wins": 10,
+   "mean_white_wins": 5.45,
+   "probe_black": {
+    "wins": 40,
+    "draws": 0,
+    "losses": 10
+   },
+   "probe_white": {
+    "wins": 28,
+    "draws": 0,
+    "losses": 22
+   }
+  },
+  {
+   "generation": 64,
+   "games": 400,
+   "black_wins": 283,
+   "white_wins": 117,
+   "draws": 0,
+   "mean_moves": 85.5025,
+   "best_black_wins": 19,
+   "mean_black_wins": 14.15,
+   "best_white_wins": 10,
+   "mean_white_wins": 5.85,
+   "probe_black": {
+    "wins": 43,
+    "draws": 0,
+    "losses": 7
+   },
+   "probe_white": {
+    "wins": 27,
+    "draws": 0,
+    "losses": 23
+   }
+  },
+  {
+   "generation": 65,
+   "games": 400,
+   "black_wins": 299,
+   "white_wins": 101,
+   "draws": 0,
+   "mean_moves": 83.9475,
+   "best_black_wins": 20,
+   "mean_black_wins": 14.95,
+   "best_white_wins": 10,
+   "mean_white_wins": 5.05,
+   "probe_black": {
+    "wins": 44,
+    "draws": 0,
+    "losses": 6
+   },
+   "probe_white": {
+    "wins": 24,
+    "draws": 0,
+    "losses": 26
+   }
+  },
+  {
+   "generation": 66,
+   "games": 400,
+   "black_wins": 294,
+   "white_wins": 106,
+   "draws": 0,
+   "mean_moves": 87.45,
+   "best_black_wins": 18,
+   "mean_black_wins": 14.7,
+   "best_white_wins": 12,
+   "mean_white_wins": 5.3,
+   "probe_black": {
+    "wins": 44,
+    "draws": 0,
+    "losses": 6
+   },
+   "probe_white": {
+    "wins": 21,
+    "draws": 0,
+    "losses": 29
+   }
+  },
+  {
+   "generation": 67,
+   "games": 400,
+   "black_wins": 309,
+   "white_wins": 91,
+   "draws": 0,
+   "mean_moves": 88.9125,
+   "best_black_wins": 19,
+   "mean_black_wins": 15.45,
+   "best_white_wins": 9,
+   "mean_white_wins": 4.55,
+   "probe_black": {
+    "wins": 44,
+    "draws": 0,
+    "losses": 6
+   },
+   "probe_white": {
+    "wins": 30,
+    "draws": 0,
+    "losses": 20
+   }
+  },
+  {
+   "generation": 68,
+   "games": 400,
+   "black_wins": 290,
+   "white_wins": 110,
+   "draws": 0,
+   "mean_moves": 90.375,
+   "best_black_wins": 20,
+   "mean_black_wins": 14.5,
+   "best_white_wins": 8,
+   "mean_white_wins": 5.5,
+   "probe_black": {
+    "wins": 45,
+    "draws": 0,
+    "losses": 5
+   },
+   "probe_white": {
+    "wins": 21,
+    "draws": 0,
+    "losses": 29
+   }
+  },
+  {
+   "generation": 69,
+   "games": 400,
+   "black_wins": 311,
+   "white_wins": 89,
+   "draws": 0,
+   "mean_moves": 81.5125,
+   "best_black_wins": 20,
+   "mean_black_wins": 15.55,
+   "best_white_wins": 10,
+   "mean_white_wins": 4.45,
+   "probe_black": {
+    "wins": 44,
+    "draws": 0,
+    "losses": 6
+   },
+   "probe_white": {
+    "wins": 21,
+    "draws": 0,
+    "losses": 29
+   }
+  },
+  {
+   "generation": 70,
+   "games": 400,
+   "black_wins": 296,
+   "white_wins": 104,
+   "draws": 0,
+   "mean_moves": 89.66,
+   "best_black_wins": 19,
+   "mean_black_wins": 14.8,
+   "best_white_wins": 9,
+   "mean_white_wins": 5.2,
+   "probe_black": {
+    "wins": 43,
+    "draws": 0,
+    "losses": 7
+   },
+   "probe_white": {
+    "wins": 23,
+    "draws": 0,
+    "losses": 27
+   }
+  },
+  {
+   "generation": 71,
+   "games": 400,
+   "black_wins": 283,
+   "white_wins": 117,
+   "draws": 0,
+   "mean_moves": 83.9025,
+   "best_black_wins": 19,
+   "mean_black_wins": 14.15,
+   "best_white_wins": 10,
+   "mean_white_wins": 5.85,
+   "probe_black": {
+    "wins": 44,
+    "draws": 0,
+    "losses": 6
+   },
+   "probe_white": {
+    "wins": 25,
+    "draws": 0,
+    "losses": 25
+   }
+  },
+  {
+   "generation": 72,
+   "games": 400,
+   "black_wins": 271,
+   "white_wins": 129,
+   "draws": 0,
+   "mean_moves": 89.1975,
+   "best_black_wins": 20,
+   "mean_black_wins": 13.55,
+   "best_white_wins": 12,
+   "mean_white_wins": 6.45,
+   "probe_black": {
+    "wins": 42,
+    "draws": 0,
+    "losses": 8
+   },
+   "probe_white": {
+    "wins": 26,
+    "draws": 0,
+    "losses": 24
+   }
+  },
+  {
+   "generation": 73,
+   "games": 400,
+   "black_wins": 284,
+   "white_wins": 116,
+   "draws": 0,
+   "mean_moves": 83.61,
+   "best_black_wins": 20,
+   "mean_black_wins": 14.2,
+   "best_white_wins": 10,
+   "mean_white_wins": 5.8,
+   "probe_black": {
+    "wins": 43,
+    "draws": 0,
+    "losses": 7
+   },
+   "probe_white": {
+    "wins": 26,
+    "draws": 0,
+    "losses": 24
+   }
+  },
+  {
+   "generation": 74,
+   "games": 400,
+   "black_wins": 259,
+   "white_wins": 141,
+   "draws": 0,
+   "mean_moves": 86.4625,
+   "best_black_wins": 20,
+   "mean_black_wins": 12.95,
+   "best_white_wins": 11,
+   "mean_white_wins": 7.05,
+   "probe_black": {
+    "wins": 43,
+    "draws": 0,
+    "losses": 7
+   },
+   "probe_white": {
+    "wins": 26,
+    "draws": 0,
+    "losses": 24
+   }
+  },
+  {
+   "generation": 75,
+   "games": 400,
+   "black_wins": 285,
+   "white_wins": 115,
+   "draws": 0,
+   "mean_moves": 83.1125,
+   "best_black_wins": 20,
+   "mean_black_wins": 14.25,
+   "best_white_wins": 9,
+   "mean_white_wins": 5.75,
+   "probe_black": {
+    "wins": 43,
+    "draws": 0,
+    "losses": 7
+   },
+   "probe_white": {
+    "wins": 27,
+    "draws": 0,
+    "losses": 23
+   }
+  },
+  {
+   "generation": 76,
+   "games": 400,
+   "black_wins": 291,
+   "white_wins": 109,
+   "draws": 0,
+   "mean_moves": 78.1675,
+   "best_black_wins": 20,
+   "mean_black_wins": 14.55,
+   "best_white_wins": 10,
+   "mean_white_wins": 5.45,
+   "probe_black": {
+    "wins": 45,
+    "draws": 0,
+    "losses": 5
+   },
+   "probe_white": {
+    "wins": 27,
+    "draws": 0,
+    "losses": 23
+   }
+  },
+  {
+   "generation": 77,
+   "games": 400,
+   "black_wins": 297,
+   "white_wins": 103,
+   "draws": 0,
+   "mean_moves": 80.6325,
+   "best_black_wins": 20,
+   "mean_black_wins": 14.85,
+   "best_white_wins": 12,
+   "mean_white_wins": 5.15,
+   "probe_black": {
+    "wins": 47,
+    "draws": 0,
+    "losses": 3
+   },
+   "probe_white": {
+    "wins": 30,
+    "draws": 0,
+    "losses": 20
+   }
+  },
+  {
+   "generation": 78,
+   "games": 400,
+   "black_wins": 305,
+   "white_wins": 95,
+   "draws": 0,
+   "mean_moves": 76.0575,
+   "best_black_wins": 20,
+   "mean_black_wins": 15.25,
+   "best_white_wins": 8,
+   "mean_white_wins": 4.75,
+   "probe_black": {
+    "wins": 39,
+    "draws": 0,
+    "losses": 11
+   },
+   "probe_white": {
+    "wins": 28,
+    "draws": 0,
+    "losses": 22
+   }
+  },
+  {
+   "generation": 79,
+   "games": 400,
+   "black_wins": 311,
+   "white_wins": 89,
+   "draws": 0,
+   "mean_moves": 76.3025,
+   "best_black_wins": 19,
+   "mean_black_wins": 15.55,
+   "best_white_wins": 10,
+   "mean_white_wins": 4.45,
+   "probe_black": {
+    "wins": 42,
+    "draws": 0,
+    "losses": 8
+   },
+   "probe_white": {
+    "wins": 20,
+    "draws": 0,
+    "losses": 30
+   }
+  },
+  {
+   "generation": 80,
+   "games": 400,
+   "black_wins": 302,
+   "white_wins": 98,
+   "draws": 0,
+   "mean_moves": 74.385,
+   "best_black_wins": 19,
+   "mean_black_wins": 15.1,
+   "best_white_wins": 10,
+   "mean_white_wins": 4.9,
+   "probe_black": {
+    "wins": 41,
+    "draws": 0,
+    "losses": 9
+   },
+   "probe_white": {
+    "wins": 35,
+    "draws": 0,
+    "losses": 15
+   }
+  },
+  {
+   "generation": 81,
+   "games": 400,
+   "black_wins": 292,
+   "white_wins": 108,
+   "draws": 0,
+   "mean_moves": 79.705,
+   "best_black_wins": 20,
+   "mean_black_wins": 14.6,
+   "best_white_wins": 9,
+   "mean_white_wins": 5.4,
+   "probe_black": {
+    "wins": 45,
+    "draws": 0,
+    "losses": 5
+   },
+   "probe_white": {
+    "wins": 28,
+    "draws": 0,
+    "losses": 22
+   }
+  },
+  {
+   "generation": 82,
+   "games": 400,
+   "black_wins": 301,
+   "white_wins": 99,
+   "draws": 0,
+   "mean_moves": 76.4475,
+   "best_black_wins": 20,
+   "mean_black_wins": 15.05,
+   "best_white_wins": 9,
+   "mean_white_wins": 4.95,
+   "probe_black": {
+    "wins": 44,
+    "draws": 0,
+    "losses": 6
+   },
+   "probe_white": {
+    "wins": 22,
+    "draws": 0,
+    "losses": 28
+   }
+  },
+  {
+   "generation": 83,
+   "games": 400,
+   "black_wins": 283,
+   "white_wins": 117,
+   "draws": 0,
+   "mean_moves": 79.0625,
+   "best_black_wins": 19,
+   "mean_black_wins": 14.15,
+   "best_white_wins": 7,
+   "mean_white_wins": 5.85,
+   "probe_black": {
+    "wins": 41,
+    "draws": 0,
+    "losses": 9
+   },
+   "probe_white": {
+    "wins": 30,
+    "draws": 0,
+    "losses": 20
+   }
+  },
+  {
+   "generation": 84,
+   "games": 400,
+   "black_wins": 288,
+   "white_wins": 112,
+   "draws": 0,
+   "mean_moves": 82.455,
+   "best_black_wins": 20,
+   "mean_black_wins": 14.4,
+   "best_white_wins": 8,
+   "mean_white_wins": 5.6,
+   "probe_black": {
+    "wins": 41,
+    "draws": 0,
+    "losses": 9
+   },
+   "probe_white": {
+    "wins": 25,
+    "draws": 0,
+    "losses": 25
+   }
+  },
+  {
+   "generation": 85,
+   "games": 400,
+   "black_wins": 291,
+   "white_wins": 109,
+   "draws": 0,
+   "mean_moves": 79.8425,
+   "best_black_wins": 20,
+   "mean_black_wins": 14.55,
+   "best_white_wins": 8,
+   "mean_white_wins": 5.45,
+   "probe_black": {
+    "wins": 42,
+    "draws": 0,
+    "losses": 8
+   },
+   "probe_white": {
+    "wins": 25,
+    "draws": 0,
+    "losses": 25
+   }
+  },
+  {
+   "generation": 86,
+   "games": 400,
+   "black_wins": 280,
+   "white_wins": 120,
+   "draws": 0,
+   "mean_moves": 81.845,
+   "best_black_wins": 20,
+   "mean_black_wins": 14.0,
+   "best_white_wins": 10,
+   "mean_white_wins": 6.0,
+   "probe_black": {
+    "wins": 42,
+    "draws": 0,
+    "losses": 8
+   },
+   "probe_white": {
+    "wins": 33,
+    "draws": 0,
+    "losses": 17
+   }
+  },
+  {
+   "generation": 87,
+   "games": 400,
+   "black_wins": 300,
+   "white_wins": 100,
+   "draws": 0,
+   "mean_moves": 85.185,
+   "best_black_wins": 20,
+   "mean_black_wins": 15.0,
+   "best_white_wins": 9,
+   "mean_white_wins": 5.0,
+   "probe_black": {
+    "wins": 45,
+    "draws": 0,
+    "losses": 5
+   },
+   "probe_white": {
+    "wins": 24,
+    "draws": 0,
+    "losses": 26
+   }
+  },
+  {
+   "generation": 88,
+   "games": 400,
+   "black_wins": 301,
+   "white_wins": 99,
+   "draws": 0,
+   "mean_moves": 81.1225,
+   "best_black_wins": 20,
+   "mean_black_wins": 15.05,
+   "best_white_wins": 8,
+   "mean_white_wins": 4.95,
+   "probe_black": {
+    "wins": 41,
+    "draws": 0,
+    "losses": 9
+   },
+   "probe_white": {
+    "wins": 22,
+    "draws": 0,
+    "losses": 28
+   }
+  },
+  {
+   "generation": 89,
+   "games": 400,
+   "black_wins": 299,
+   "white_wins": 101,
+   "draws": 0,
+   "mean_moves": 81.9225,
+   "best_black_wins": 20,
+   "mean_black_wins": 14.95,
+   "best_white_wins": 8,
+   "mean_white_wins": 5.05,
+   "probe_black": {
+    "wins": 46,
+    "draws": 0,
+    "losses": 4
+   },
+   "probe_white": {
+    "wins": 18,
+    "draws": 0,
+    "losses": 32
+   }
+  },
+  {
+   "generation": 90,
+   "games": 400,
+   "black_wins": 309,
+   "white_wins": 91,
+   "draws": 0,
+   "mean_moves": 81.0175,
+   "best_black_wins": 20,
+   "mean_black_wins": 15.45,
+   "best_white_wins": 8,
+   "mean_white_wins": 4.55,
+   "probe_black": {
+    "wins": 46,
+    "draws": 0,
+    "losses": 4
+   },
+   "probe_white": {
+    "wins": 31,
+    "draws": 0,
+    "losses": 19
+   }
+  },
+  {
+   "generation": 91,
+   "games": 400,
+   "black_wins": 330,
+   "white_wins": 70,
+   "draws": 0,
+   "mean_moves": 74.185,
+   "best_black_wins": 20,
+   "mean_black_wins": 16.5,
+   "best_white_wins": 9,
+   "mean_white_wins": 3.5,
+   "probe_black": {
+    "wins": 44,
+    "draws": 0,
+    "losses": 6
+   },
+   "probe_white": {
+    "wins": 31,
+    "draws": 0,
+    "losses": 19
+   }
+  },
+  {
+   "generation": 92,
+   "games": 400,
+   "black_wins": 338,
+   "white_wins": 62,
+   "draws": 0,
+   "mean_moves": 70.58,
+   "best_black_wins": 20,
+   "mean_black_wins": 16.9,
+   "best_white_wins": 7,
+   "mean_white_wins": 3.1,
+   "probe_black": {
+    "wins": 38,
+    "draws": 0,
+    "losses": 12
+   },
+   "probe_white": {
+    "wins": 30,
+    "draws": 0,
+    "losses": 20
+   }
+  },
+  {
+   "generation": 93,
+   "games": 400,
+   "black_wins": 330,
+   "white_wins": 70,
+   "draws": 0,
+   "mean_moves": 76.69,
+   "best_black_wins": 20,
+   "mean_black_wins": 16.5,
+   "best_white_wins": 7,
+   "mean_white_wins": 3.5,
+   "probe_black": {
+    "wins": 42,
+    "draws": 0,
+    "losses": 8
+   },
+   "probe_white": {
+    "wins": 30,
+    "draws": 0,
+    "losses": 20
+   }
+  },
+  {
+   "generation": 94,
+   "games": 400,
+   "black_wins": 302,
+   "white_wins": 98,
+   "draws": 0,
+   "mean_moves": 80.005,
+   "best_black_wins": 20,
+   "mean_black_wins": 15.1,
+   "best_white_wins": 8,
+   "mean_white_wins": 4.9,
+   "probe_black": {
+    "wins": 46,
+    "draws": 0,
+    "losses": 4
+   },
+   "probe_white": {
+    "wins": 22,
+    "draws": 0,
+    "losses": 28
+   }
+  },
+  {
+   "generation": 95,
+   "games": 400,
+   "black_wins": 317,
+   "white_wins": 83,
+   "draws": 0,
+   "mean_moves": 76.5675,
+   "best_black_wins": 20,
+   "mean_black_wins": 15.85,
+   "best_white_wins": 8,
+   "mean_white_wins": 4.15,
+   "probe_black": {
+    "wins": 47,
+    "draws": 0,
+    "losses": 3
+   },
+   "probe_white": {
+    "wins": 24,
+    "draws": 0,
+    "losses": 26
+   }
+  },
+  {
+   "generation": 96,
+   "games": 400,
+   "black_wins": 345,
+   "white_wins": 55,
+   "draws": 0,
+   "mean_moves": 70.0975,
+   "best_black_wins": 20,
+   "mean_black_wins": 17.25,
+   "best_white_wins": 6,
+   "mean_white_wins": 2.75,
+   "probe_black": {
+    "wins": 46,
+    "draws": 0,
+    "losses": 4
+   },
+   "probe_white": {
+    "wins": 32,
+    "draws": 0,
+    "losses": 18
+   }
+  },
+  {
+   "generation": 97,
+   "games": 400,
+   "black_wins": 333,
+   "white_wins": 67,
+   "draws": 0,
+   "mean_moves": 67.3175,
+   "best_black_wins": 20,
+   "mean_black_wins": 16.65,
+   "best_white_wins": 7,
+   "mean_white_wins": 3.35,
+   "probe_black": {
+    "wins": 47,
+    "draws": 0,
+    "losses": 3
+   },
+   "probe_white": {
+    "wins": 27,
+    "draws": 0,
+    "losses": 23
+   }
+  },
+  {
+   "generation": 98,
+   "games": 400,
+   "black_wins": 366,
+   "white_wins": 34,
+   "draws": 0,
+   "mean_moves": 62.21,
+   "best_black_wins": 20,
+   "mean_black_wins": 18.3,
+   "best_white_wins": 3,
+   "mean_white_wins": 1.7,
+   "probe_black": {
+    "wins": 45,
+    "draws": 0,
+    "losses": 5
+   },
+   "probe_white": {
+    "wins": 29,
+    "draws": 0,
+    "losses": 21
+   }
+  },
+  {
+   "generation": 99,
+   "games": 400,
+   "black_wins": 324,
+   "white_wins": 76,
+   "draws": 0,
+   "mean_moves": 68.375,
+   "best_black_wins": 20,
+   "mean_black_wins": 16.2,
+   "best_white_wins": 6,
+   "mean_white_wins": 3.8,
+   "probe_black": {
+    "wins": 43,
+    "draws": 0,
+    "losses": 7
+   },
+   "probe_white": {
+    "wins": 23,
+    "draws": 0,
+    "losses": 27
+   }
+  },
+  {
+   "generation": 100,
+   "games": 400,
+   "black_wins": 355,
+   "white_wins": 45,
+   "draws": 0,
+   "mean_moves": 62.0525,
+   "best_black_wins": 20,
+   "mean_black_wins": 17.75,
+   "best_white_wins": 5,
+   "mean_white_wins": 2.25,
+   "probe_black": {
+    "wins": 47,
+    "draws": 0,
+    "losses": 3
+   },
+   "probe_white": {
+    "wins": 28,
+    "draws": 0,
+    "losses": 22
+   }
+  }
+ ]
+}

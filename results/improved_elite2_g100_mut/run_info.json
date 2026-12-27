@@ -1,0 +1,94 @@
+{
+ "tag": "improved_elite2_g100_mut",
+ "seeds": [
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49
+ ],
+ "train_args": [
+  "--generations",
+  "100",
+  "--population-size",
+  "20",
+  "--elite",
+  "2",
+  "--mutation-rate",
+  "0.05",
+  "--mutation-scale",
+  "0.5"
+ ],
+ "eval_games": 200,
+ "started_utc": "2026-12-27T17:11:09+00:00",
+ "wall_seconds": 1713.8,
+ "machine": {
+  "platform": "Linux-6.18.67+-x86_64-with-glibc2.39",
+  "processor": "x86_64",
+  "cpu_count": 4,
+  "python": "3.13.18",
+  "numpy": "2.1.3"
+ },
+ "parallel_workers": 4,
+ "runs": [
+  {
+   "seed": 42,
+   "train_command": "-m gomoku_ea.train --generations 100 --population-size 20 --elite 2 --mutation-rate 0.05 --mutation-scale 0.5 --seed 42 --output /tmp/gomoku_work/genomes_seed_42.npz --history /kaggle/working/results/improved_elite2_g100_mut/seed_42/history.json --probe-every 1 --probe-games 100",
+   "evaluate_command": "-m gomoku_ea.evaluate --genomes /tmp/gomoku_work/genomes_seed_42.npz --games 200 --seed 42 --json /kaggle/working/results/improved_elite2_g100_mut/seed_42/eval.json",
+   "train_seconds": 843.7,
+   "evaluate_seconds": 24.9
+  },
+  {
+   "seed": 43,
+   "train_command": "-m gomoku_ea.train --generations 100 --population-size 20 --elite 2 --mutation-rate 0.05 --mutation-scale 0.5 --seed 43 --output /tmp/gomoku_work/genomes_seed_43.npz --history /kaggle/working/results/improved_elite2_g100_mut/seed_43/history.json --probe-every 1 --probe-games 100",
+   "evaluate_command": "-m gomoku_ea.evaluate --genomes /tmp/gomoku_work/genomes_seed_43.npz --games 200 --seed 43 --json /kaggle/working/results/improved_elite2_g100_mut/seed_43/eval.json",
+   "train_seconds": 918.1,
+   "evaluate_seconds": 25.5
+  },
+  {
+   "seed": 44,
+   "train_command": "-m gomoku_ea.train --generations 100 --population-size 20 --elite 2 --mutation-rate 0.05 --mutation-scale 0.5 --seed 44 --output /tmp/gomoku_work/genomes_seed_44.npz --history /kaggle/working/results/improved_elite2_g100_mut/seed_44/history.json --probe-every 1 --probe-games 100",
+   "evaluate_command": "-m gomoku_ea.evaluate --genomes /tmp/gomoku_work/genomes_seed_44.npz --games 200 --seed 44 --json /kaggle/working/results/improved_elite2_g100_mut/seed_44/eval.json",
+   "train_seconds": 958.3,
+   "evaluate_seconds": 25.6
+  },
+  {
+   "seed": 45,
+   "train_command": "-m gomoku_ea.train --generations 100 --population-size 20 --elite 2 --mutation-rate 0.05 --mutation-scale 0.5 --seed 45 --output /tmp/gomoku_work/genomes_seed_45.npz --history /kaggle/working/results/improved_elite2_g100_mut/seed_45/history.json --probe-every 1 --probe-games 100",
+   "evaluate_command": "-m gomoku_ea.evaluate --genomes /tmp/gomoku_work/genomes_seed_45.npz --games 200 --seed 45 --json /kaggle/working/results/improved_elite2_g100_mut/seed_45/eval.json",
+   "train_seconds": 796.8,
+   "evaluate_seconds": 24.6
+  },
+  {
+   "seed": 46,
+   "train_command": "-m gomoku_ea.train --generations 100 --population-size 20 --elite 2 --mutation-rate 0.05 --mutation-scale 0.5 --seed 46 --output /tmp/gomoku_work/genomes_seed_46.npz --history /kaggle/working/results/improved_elite2_g100_mut/seed_46/history.json --probe-every 1 --probe-games 100",
+   "evaluate_command": "-m gomoku_ea.evaluate --genomes /tmp/gomoku_work/genomes_seed_46.npz --games 200 --seed 46 --json /kaggle/working/results/improved_elite2_g100_mut/seed_46/eval.json",
+   "train_seconds": 656.0,
+   "evaluate_seconds": 26.0
+  },
+  {
+   "seed": 47,
+   "train_command": "-m gomoku_ea.train --generations 100 --population-size 20 --elite 2 --mutation-rate 0.05 --mutation-scale 0.5 --seed 47 --output /tmp/gomoku_work/genomes_seed_47.npz --history /kaggle/working/results/improved_elite2_g100_mut/seed_47/history.json --probe-every 1 --probe-games 100",
+   "evaluate_command": "-m gomoku_ea.evaluate --genomes /tmp/gomoku_work/genomes_seed_47.npz --games 200 --seed 47 --json /kaggle/working/results/improved_elite2_g100_mut/seed_47/eval.json",
+   "train_seconds": 689.1,
+   "evaluate_seconds": 18.3
+  },
+  {
+   "seed": 48,
+   "train_command": "-m gomoku_ea.train --generations 100 --population-size 20 --elite 2 --mutation-rate 0.05 --mutation-scale 0.5 --seed 48 --output /tmp/gomoku_work/genomes_seed_48.npz --history /kaggle/working/results/improved_elite2_g100_mut/seed_48/history.json --probe-every 1 --probe-games 100",
+   "evaluate_command": "-m gomoku_ea.evaluate --genomes /tmp/gomoku_work/genomes_seed_48.npz --games 200 --seed 48 --json /kaggle/working/results/improved_elite2_g100_mut/seed_48/eval.json",
+   "train_seconds": 757.3,
+   "evaluate_seconds": 12.8
+  },
+  {
+   "seed": 49,
+   "train_command": "-m gomoku_ea.train --generations 100 --population-size 20 --elite 2 --mutation-rate 0.05 --mutation-scale 0.5 --seed 49 --output /tmp/gomoku_work/genomes_seed_49.npz --history /kaggle/working/results/improved_elite2_g100_mut/seed_49/history.json --probe-every 1 --probe-games 100",
+   "evaluate_command": "-m gomoku_ea.evaluate --genomes /tmp/gomoku_work/genomes_seed_49.npz --games 200 --seed 49 --json /kaggle/working/results/improved_elite2_g100_mut/seed_49/eval.json",
+   "train_seconds": 569.4,
+   "evaluate_seconds": 15.3
+  }
+ ]
+}

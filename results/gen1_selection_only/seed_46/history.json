@@ -1,0 +1,37 @@
+{
+ "seed": 46,
+ "generations": 1,
+ "settings": {
+  "population_size": 20,
+  "hidden_size": 100,
+  "opponents": null,
+  "mutation_rate": 0.01,
+  "mutation_scale": 0.1,
+  "share_radius": 1.0,
+  "elite": 0
+ },
+ "history": [
+  {
+   "generation": 1,
+   "games": 400,
+   "black_wins": 199,
+   "white_wins": 201,
+   "draws": 0,
+   "mean_moves": 110.0075,
+   "best_black_wins": 14,
+   "mean_black_wins": 9.95,
+   "best_white_wins": 14,
+   "mean_white_wins": 10.05,
+   "probe_black": {
+    "wins": 32,
+    "draws": 0,
+    "losses": 18
+   },
+   "probe_white": {
+    "wins": 28,
+    "draws": 0,
+    "losses": 22
+   }
+  }
+ ]
+}

@@ -1,0 +1,3 @@
+generation   1/1  games 400  black wins 197  white wins 203  draws 0  mean moves 109.8  best black 15  best white 17
+saved the best black and white networks of the final generation to /tmp/gomoku_work/genomes_seed_49.npz
+wrote the per-generation history to /kaggle/working/results/gen1_selection_only/seed_49/history.json

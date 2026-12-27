@@ -1,0 +1,47 @@
+{
+ "evolved networks": {
+  "as_black": {
+   "wins": 80,
+   "draws": 0,
+   "losses": 20,
+   "win_rate": 0.8
+  },
+  "as_white": {
+   "wins": 83,
+   "draws": 0,
+   "losses": 17,
+   "win_rate": 0.83
+  },
+  "win_rate": 0.815
+ },
+ "untrained networks": {
+  "as_black": {
+   "wins": 42,
+   "draws": 0,
+   "losses": 58,
+   "win_rate": 0.42
+  },
+  "as_white": {
+   "wins": 48,
+   "draws": 0,
+   "losses": 52,
+   "win_rate": 0.48
+  },
+  "win_rate": 0.45
+ },
+ "random mover": {
+  "as_black": {
+   "wins": 57,
+   "draws": 0,
+   "losses": 43,
+   "win_rate": 0.57
+  },
+  "as_white": {
+   "wins": 49,
+   "draws": 0,
+   "losses": 51,
+   "win_rate": 0.49
+  },
+  "win_rate": 0.53
+ }
+}
