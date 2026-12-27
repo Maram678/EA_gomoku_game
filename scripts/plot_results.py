@@ -112,37 +112,34 @@ def plot_training(tag_runs: dict[str, list[dict]], path: Path) -> None:
     plt.close(fig)
 
 
-def plot_evaluation(tag_summaries: dict[str, dict], path: Path) -> None:
-    groups = []
-    for tag, summary in tag_summaries.items():
-        for row in ROWS:
-            if row != "evolved networks" and tag != next(iter(tag_summaries)):
-                continue
-            label = row if len(tag_summaries) == 1 or row != "evolved networks" \
-                else f"evolved ({tag})"
-            groups.append((label, summary["evaluation"][row]))
-    fig, ax = plt.subplots(figsize=(8, 3.8))
+def plot_evaluation(bars: list[tuple[str, dict]], references: dict, path: Path) -> None:
+    """Bars for each evolved configuration, then the two references of the first one."""
+    groups = [(label, summary["evaluation"]["evolved networks"]) for label, summary in bars]
+    groups += [(row, references["evaluation"][row]) for row in ROWS[1:]]
+    fig, ax = plt.subplots(figsize=(10, 4.2))
     width = 0.38
     x = np.arange(len(groups))
     for k, (side, colour) in enumerate((("as_black", "#333333"), ("as_white", "#9ecae1"))):
         means = [g[side]["mean"] for _, g in groups]
         stds = [g[side]["std"] for _, g in groups]
         pos = x + (k - 0.5) * width
-        ax.bar(pos, means, width, yerr=stds, capsize=3, color=colour, edgecolor="#333333",
-               label=f"playing {side[3:]}")
+        ax.bar(pos, means, width, color=colour, edgecolor="#333333", label=f"playing {side[3:]}")
+        ax.errorbar(pos, means, yerr=stds, fmt="none", ecolor="#d62728", capsize=3)
         for p, (_, g) in zip(pos, groups, strict=True):
             ax.scatter(np.full(len(g[side]["per_seed"]), p), g[side]["per_seed"], s=8,
-                       color="#d62728", zorder=3)
-    n = len(next(iter(tag_summaries.values()))["seeds"])
-    ax.set_xticks(x, [label for label, _ in groups])
+                       color="#ff7f0e", zorder=3)
+    n = len(references["seeds"])
+    ax.set_xticks(x, [label for label, _ in groups], fontsize=8)
     ax.set_ylabel("win rate against a random mover")
     ax.set_ylim(0, 1)
-    ax.set_title(f"Evaluation, 100 games per colour per seed (bars: mean ± sd over {n} seeds, "
-                 "dots: seeds)", fontsize=10)
-    ax.legend(fontsize=8)
+    ax.axhline(0.5, color="#888888", linewidth=0.8, linestyle="--")
+    ax.set_title(f"Evaluation: 100 games per colour per seed against a random mover\n"
+                 f"(bars: mean, red: ± sd over {n} seeds, orange dots: single seeds)",
+                 fontsize=10)
+    ax.legend(fontsize=8, loc="upper right")
     ax.grid(axis="y", alpha=0.3)
     fig.tight_layout()
-    fig.savefig(path, dpi=110)
+    fig.savefig(path, dpi=100)
     plt.close(fig)
 
 
@@ -191,25 +188,34 @@ def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--results", type=Path, default=Path("results"))
     parser.add_argument("--assets", type=Path, default=Path("assets"))
-    parser.add_argument("--tags", nargs="+", default=["baseline"])
+    parser.add_argument("--bars", nargs="+", default=["baseline=evolved, 30 generations"],
+                        help="TAG=LABEL for each evolved bar; the first gives the references")
+    parser.add_argument("--curves", nargs="+", default=["baseline"],
+                        help="TAG[=LABEL] for each training-curve figure group")
+    parser.add_argument("--curves-file", default="training_curves.png")
     parser.add_argument("--game-tag", default="baseline")
     parser.add_argument("--game-seed", type=int, default=42)
     args = parser.parse_args()
     args.assets.mkdir(exist_ok=True)
-    tag_runs = {tag: load_tag(args.results, tag) for tag in args.tags}
-    tag_summaries = {}
+    bars = [item.split("=", 1) for item in args.bars]
+    curve_items = [(item.split("=", 1) + [item])[:2] for item in args.curves]
+    tags = dict.fromkeys([tag for tag, _ in bars] + [tag for tag, _ in curve_items])
+    tag_runs = {tag: load_tag(args.results, tag) for tag in tags}
+    summaries = {}
     for tag, runs in tag_runs.items():
-        tag_summaries[tag] = summarise(runs)
-        (args.results / tag / "summary.json").write_text(json.dumps(tag_summaries[tag], indent=1))
+        summaries[tag] = summarise(runs)
+        (args.results / tag / "summary.json").write_text(json.dumps(summaries[tag], indent=1))
         print(f"== {tag} ({len(runs)} seeds)")
-        for row, sides in tag_summaries[tag]["evaluation"].items():
+        for row, sides in summaries[tag]["evaluation"].items():
             print(f"{row:<20} " + "  ".join(
-                f"{side} {v['mean']:.3f} ± {v['std']:.3f} [{v['min']:.2f}, {v['max']:.2f}]"
+                f"{side} {v['mean']:.3f} +- {v['std']:.3f} [{v['min']:.2f}, {v['max']:.2f}]"
                 for side, v in sides.items()))
         print("seeds where evolved > untrained:",
-              tag_summaries[tag]["seeds_where_evolved_beats_untrained"])
-    plot_training(tag_runs, args.assets / "training_curves.png")
-    plot_evaluation(tag_summaries, args.assets / "evaluation.png")
+              summaries[tag]["seeds_where_evolved_beats_untrained"])
+    plot_training({label: tag_runs[tag] for tag, label in curve_items},
+                  args.assets / args.curves_file)
+    plot_evaluation([(label, summaries[tag]) for tag, label in bars], summaries[bars[0][0]],
+                    args.assets / "evaluation.png")
     game_run = next(r for r in tag_runs[args.game_tag] if r["seed"] == args.game_seed)
     render_game(game_run["game"], args.assets / "evolved_game.gif",
                 args.assets / "evolved_game_final.png",
