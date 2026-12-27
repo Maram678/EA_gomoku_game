@@ -225,6 +225,31 @@ def test_evolution_is_reproducible_from_the_seed():
     assert not np.array_equal(run(11), run(12))
 
 
+def test_elite_networks_survive_unchanged_and_default_keeps_no_one():
+    settings = EvolutionSettings(population_size=4, hidden_size=8, elite=2)
+    evolution = CoEvolution(settings, np.random.default_rng(0))
+    evolution.evaluate()
+    evolution.black_wins = np.array([1.0, 3.0, 0.0, 2.0])
+    old_black = list(evolution.black_population)
+    evolution.evolve()
+    assert evolution.black_population[0] is old_black[1]
+    assert evolution.black_population[1] is old_black[3]
+    assert len(evolution.black_population) == 4
+    assert all(child is not parent for child in evolution.black_population[2:]
+               for parent in old_black)
+
+
+def test_elite_zero_gives_the_same_run_as_before():
+    def run(settings):
+        evolution = CoEvolution(settings, np.random.default_rng(3))
+        evolution.evaluate()
+        evolution.evolve()
+        return np.stack([network.genome() for network in evolution.black_population])
+
+    assert np.array_equal(run(SMALL), run(EvolutionSettings(population_size=4, hidden_size=8,
+                                                            elite=0)))
+
+
 def test_evolve_and_best_require_an_evaluation_first():
     evolution = CoEvolution(SMALL, np.random.default_rng(0))
     with pytest.raises(RuntimeError, match="evaluate"):
@@ -266,6 +291,8 @@ def test_best_returns_the_networks_with_the_most_wins():
         {"population_size": 4, "opponents": 5},
         {"mutation_rate": 1.5},
         {"share_radius": -1.0},
+        {"population_size": 4, "elite": 4},
+        {"elite": -1},
     ],
 )
 def test_invalid_settings_are_rejected(kwargs):

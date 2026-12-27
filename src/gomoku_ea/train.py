@@ -118,6 +118,12 @@ def build_parser() -> argparse.ArgumentParser:
         default=1.0,
         help="fitness-sharing radius as a multiple of the mean pairwise distance (0 disables it)",
     )
+    parser.add_argument(
+        "--elite",
+        type=int,
+        default=0,
+        help="networks per colour copied unchanged into the next generation (default 0: none)",
+    )
     parser.add_argument("--seed", type=int, default=42)
     parser.add_argument("--output", type=Path, default=Path("outputs/best_genomes.npz"))
     parser.add_argument(
@@ -151,6 +157,7 @@ def main(argv: list[str] | None = None) -> None:
             mutation_rate=args.mutation_rate,
             mutation_scale=args.mutation_scale,
             share_radius=args.share_radius,
+            elite=args.elite,
         )
         if args.generations < 1:
             raise ValueError("generations must be at least 1")

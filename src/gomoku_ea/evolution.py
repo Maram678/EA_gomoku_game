@@ -24,7 +24,9 @@ class EvolutionSettings:
 
     `opponents` is the number of games each network plays per generation; None means
     every black network meets every white network. `share_radius` is the fitness-sharing
-    radius as a multiple of the mean pairwise distance in the population.
+    radius as a multiple of the mean pairwise distance in the population. `elite` is the
+    number of networks per colour with the most wins that are copied unchanged into the
+    next generation; the default 0 replaces the whole population, as in the original.
     """
 
     population_size: int = 20
@@ -33,6 +35,7 @@ class EvolutionSettings:
     mutation_rate: float = 0.01
     mutation_scale: float = 0.1
     share_radius: float = 1.0
+    elite: int = 0
 
     def __post_init__(self) -> None:
         if self.population_size < 2:
@@ -43,6 +46,8 @@ class EvolutionSettings:
             raise ValueError("mutation_rate must be between 0 and 1")
         if self.share_radius < 0:
             raise ValueError("share_radius must not be negative")
+        if not 0 <= self.elite < self.population_size:
+            raise ValueError("elite must be at least 0 and smaller than population_size")
 
 
 @dataclass(frozen=True)
@@ -189,8 +194,10 @@ class CoEvolution:
     def _breed(self, population: list[Network], wins: np.ndarray) -> list[Network]:
         fitness = adjusted_fitness(wins, population, self.settings.share_radius)
         probabilities = selection_probabilities(fitness)
-        children = []
-        for _ in range(len(population)):
+        # Elitism (off by default): the top scorers by raw wins survive unchanged.
+        order = np.argsort(-np.asarray(wins), kind="stable")
+        children = [population[int(i)] for i in order[: self.settings.elite]]
+        for _ in range(len(population) - self.settings.elite):
             first, second = self.rng.choice(len(population), size=2, p=probabilities)
             child = crossover(population[first], population[second], self.rng)
             child = mutate(
