@@ -7,8 +7,9 @@ Example:
 from __future__ import annotations
 
 import argparse
+import json
 from collections.abc import Callable
-from dataclasses import dataclass
+from dataclasses import asdict, dataclass
 from pathlib import Path
 
 import numpy as np
@@ -112,12 +113,28 @@ def format_report(results: dict[str, tuple[Score, Score]]) -> str:
     return "\n".join(lines)
 
 
+def results_to_dict(results: dict[str, tuple[Score, Score]]) -> dict[str, dict]:
+    """The scores as plain numbers, for a JSON file."""
+    out = {}
+    for name, (as_black, as_white) in results.items():
+        total = as_black + as_white
+        out[name] = {
+            "as_black": {**asdict(as_black), "win_rate": as_black.win_rate},
+            "as_white": {**asdict(as_white), "win_rate": as_white.win_rate},
+            "win_rate": total.win_rate,
+        }
+    return out
+
+
 def main(argv: list[str] | None = None) -> None:
     """Entry point of `python -m gomoku_ea.evaluate`."""
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--genomes", type=Path, default=Path("outputs/best_genomes.npz"))
     parser.add_argument("--games", type=int, default=200, help="total games, half per colour")
     parser.add_argument("--seed", type=int, default=0)
+    parser.add_argument(
+        "--json", type=Path, default=None, help="also write the scores to this JSON file"
+    )
     args = parser.parse_args(argv)
     if args.games < 2:
         parser.error("--games must be at least 2 (one game per colour)")
@@ -127,6 +144,9 @@ def main(argv: list[str] | None = None) -> None:
         parser.error(str(error))
     results = evaluate(black, white, args.games, np.random.default_rng(args.seed))
     print(format_report(results))
+    if args.json is not None:
+        args.json.parent.mkdir(parents=True, exist_ok=True)
+        args.json.write_text(json.dumps(results_to_dict(results), indent=1))
 
 
 if __name__ == "__main__":

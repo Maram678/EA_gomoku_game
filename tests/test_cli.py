@@ -1,3 +1,4 @@
+import json
 import os
 import subprocess
 import sys
@@ -47,6 +48,46 @@ def test_training_is_reproducible_from_the_seed():
     assert not np.array_equal(run(5), run(6))
 
 
+def test_history_records_every_generation_without_changing_the_evolution():
+    settings = EvolutionSettings(population_size=3, hidden_size=6)
+    history = []
+    plain = train.run_evolution(settings, 4, 7, log=lambda line: None)
+    logged = train.run_evolution(
+        settings, 4, 7, log=lambda line: None, history=history, probe_every=3, probe_games=4
+    )
+
+    for a, b in zip(plain, logged, strict=True):
+        assert np.array_equal(a.genome(), b.genome())
+    assert [entry["generation"] for entry in history] == [1, 2, 3, 4]
+    for entry in history:
+        assert entry["black_wins"] + entry["white_wins"] + entry["draws"] == entry["games"] == 9
+        assert entry["best_black_wins"] >= entry["mean_black_wins"]
+    # Probes in the first generation, every third one and the last one.
+    probed = [entry["generation"] for entry in history if "probe_black" in entry]
+    assert probed == [1, 3, 4]
+    for entry in history:
+        if "probe_black" in entry:
+            assert sum(entry["probe_black"].values()) == 2
+            assert sum(entry["probe_white"].values()) == 2
+
+
+def test_train_writes_the_history_file(tmp_path, capsys):
+    history_path = tmp_path / "history.json"
+    train.main(
+        [
+            "--generations", "2", *TINY, "--seed", "1",
+            "--output", str(tmp_path / "best.npz"),
+            "--history", str(history_path), "--probe-every", "1", "--probe-games", "2",
+        ]
+    )
+    capsys.readouterr()
+    record = json.loads(history_path.read_text())
+    assert record["seed"] == 1
+    assert record["settings"]["population_size"] == 3
+    assert len(record["history"]) == 2
+    assert all("probe_white" in entry for entry in record["history"])
+
+
 def test_train_rejects_invalid_arguments(tmp_path, capsys):
     for arguments in (["--generations", "0"], ["--population-size", "1"]):
         with pytest.raises(SystemExit):
@@ -66,6 +107,18 @@ def test_evaluate_prints_a_win_rate_for_the_evolved_networks(genomes, capsys):
         assert sum(map(int, as_black.split("/"))) == 3
         assert sum(map(int, as_white.split("/"))) == 3
         assert 0.0 <= float(win_rate) <= 1.0
+
+
+def test_evaluate_writes_the_scores_to_json(genomes, tmp_path, capsys):
+    path = tmp_path / "eval.json"
+    evaluate.main(["--genomes", str(genomes), "--games", "4", "--json", str(path)])
+    capsys.readouterr()
+    scores = json.loads(path.read_text())
+    assert set(scores) == {"evolved networks", "untrained networks", "random mover"}
+    for row in scores.values():
+        for side in ("as_black", "as_white"):
+            assert row[side]["wins"] + row[side]["draws"] + row[side]["losses"] == 2
+        assert 0.0 <= row["win_rate"] <= 1.0
 
 
 def test_score_against_random_counts_every_game_from_the_right_side():
