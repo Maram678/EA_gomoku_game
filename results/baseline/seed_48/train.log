@@ -1,0 +1,32 @@
+generation   1/30  games 400  black wins 182  white wins 218  draws 0  mean moves 108.3  best black 16  best white 17
+generation   2/30  games 400  black wins 204  white wins 196  draws 0  mean moves 105.6  best black 15  best white 18
+generation   3/30  games 400  black wins 208  white wins 192  draws 0  mean moves 105.7  best black 17  best white 20
+generation   4/30  games 400  black wins 204  white wins 196  draws 0  mean moves 109.8  best black 18  best white 16
+generation   5/30  games 400  black wins 212  white wins 188  draws 0  mean moves 109.6  best black 15  best white 13
+generation   6/30  games 400  black wins 195  white wins 205  draws 0  mean moves 109.4  best black 19  best white 17
+generation   7/30  games 400  black wins 172  white wins 228  draws 0  mean moves 109.6  best black 15  best white 17
+generation   8/30  games 400  black wins 198  white wins 202  draws 0  mean moves 107.4  best black 16  best white 15
+generation   9/30  games 400  black wins 197  white wins 203  draws 0  mean moves 107.3  best black 16  best white 15
+generation  10/30  games 400  black wins 213  white wins 187  draws 0  mean moves 108.1  best black 15  best white 13
+generation  11/30  games 400  black wins 240  white wins 160  draws 0  mean moves 105.3  best black 16  best white 12
+generation  12/30  games 400  black wins 236  white wins 164  draws 0  mean moves 108.2  best black 17  best white 12
+generation  13/30  games 400  black wins 215  white wins 185  draws 0  mean moves 109.6  best black 15  best white 14
+generation  14/30  games 400  black wins 223  white wins 177  draws 0  mean moves 108.9  best black 17  best white 14
+generation  15/30  games 400  black wins 255  white wins 145  draws 0  mean moves 108.9  best black 18  best white 11
+generation  16/30  games 400  black wins 241  white wins 159  draws 0  mean moves 106.0  best black 18  best white 14
+generation  17/30  games 400  black wins 234  white wins 166  draws 0  mean moves 106.4  best black 16  best white 15
+generation  18/30  games 400  black wins 253  white wins 147  draws 0  mean moves 102.8  best black 17  best white 12
+generation  19/30  games 400  black wins 224  white wins 176  draws 0  mean moves 107.8  best black 16  best white 14
+generation  20/30  games 400  black wins 234  white wins 166  draws 0  mean moves 106.7  best black 17  best white 14
+generation  21/30  games 400  black wins 221  white wins 179  draws 0  mean moves 105.4  best black 17  best white 13
+generation  22/30  games 400  black wins 228  white wins 172  draws 0  mean moves 103.3  best black 15  best white 15
+generation  23/30  games 400  black wins 187  white wins 213  draws 0  mean moves 104.7  best black 15  best white 16
+generation  24/30  games 400  black wins 209  white wins 191  draws 0  mean moves 102.7  best black 17  best white 14
+generation  25/30  games 400  black wins 167  white wins 233  draws 0  mean moves 103.1  best black 14  best white 19
+generation  26/30  games 400  black wins 199  white wins 201  draws 0  mean moves 98.7  best black 16  best white 15
+generation  27/30  games 400  black wins 188  white wins 212  draws 0  mean moves 98.4  best black 17  best white 16
+generation  28/30  games 400  black wins 191  white wins 209  draws 0  mean moves 98.8  best black 13  best white 14
+generation  29/30  games 400  black wins 177  white wins 223  draws 0  mean moves 104.0  best black 14  best white 17
+generation  30/30  games 400  black wins 177  white wins 223  draws 0  mean moves 101.0  best black 14  best white 17
+saved the best black and white networks of the final generation to /tmp/gomoku_work/genomes_seed_48.npz
+wrote the per-generation history to /kaggle/working/results/baseline/seed_48/history.json
